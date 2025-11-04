@@ -64,8 +64,8 @@ my_memcpy:
 ; --- my_strcmp ---
 my_strcmp:
 .loop:
-    movzx eax, byte [rdi]
-    movzx ecx, byte [rsi]
+    movsx eax, byte [rdi]
+    movsx ecx, byte [rsi]
     cmp eax, ecx
     jne .difference
     test eax, eax
